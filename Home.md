@@ -1,3 +1,9 @@
 Welcome to the python-lima-2023 wiki!
 
 - 23 de agosto: Formulario para enviar libreta sobre ternas pitagóricas. https://forms.gle/Wuhpmee2pMk4KhBx8
+- 30 de agosto: Ejercicios:
+  - En una libreta de jupyter nueva, define una función tal que, dados argumentos: `cantidad' y `rango' (dos enteros positivos), regrese un conjunto con `cantidad' números enteros aleatorios, que pueden estar entre `-rango' y `rango'.
+  - Define ahora una función tal que, dado un conjunto de números enteros, regrese un subconjunto del conjunto tal que la suma de los elementos del subconjunto sea 0. Si no existe tal conjunto, la función debe regresar `False'.
+  - *Opcional* Define una función tal que, dado un conjunto de números enteros, regrese dos subconjuntos diferentes del conjunto tal que la suma de los elementos de los subconjuntos sea la misma. Si no existen tales conjuntos, la función debe regresar `False'.
+  - *Opcional* Dado un entero positivo $n$, determina un conjunto de $n$ números enteros $A$ tal que el único subconjunto de $A$ que tenga suma cero sea $A$. 
+  - Envía el enlace a la libreta en Google Colab por medio del formulario: https://forms.gle/uJEj5dz4sVGHJfv57
