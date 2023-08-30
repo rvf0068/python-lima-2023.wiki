@@ -7,3 +7,4 @@ Welcome to the python-lima-2023 wiki!
   - *Opcional* Define una función tal que, dado un conjunto de números enteros, regrese dos subconjuntos diferentes del conjunto tal que la suma de los elementos de los subconjuntos sea la misma. Si no existen tales conjuntos, la función debe regresar `False`.
   - *Opcional* Dado un entero positivo $n$, determina un conjunto de $n$ números enteros $A$ tal que el único subconjunto de $A$ que tenga suma cero sea $A$. 
   - Envía el enlace a la libreta en Google Colab por medio del formulario: https://forms.gle/uJEj5dz4sVGHJfv57
+  - **Ejercicios de clases** Define una clase que llame `Perro`, que tenga un atributo `nombre` y un método `sonido` (sin argumentos). Cuando se corra el método `sonido` en una instancia de la clase `Perro`, se debe regresar la cadena `"Guau"`. Hacer una clase `Gato` análoga.
