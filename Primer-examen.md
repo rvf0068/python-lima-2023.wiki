@@ -1,0 +1,2 @@
+- teoría https://forms.gle/JPYG3L7kwTbUFKUG6
+- práctica https://forms.gle/diNoX5QEEuWN5J4WA
