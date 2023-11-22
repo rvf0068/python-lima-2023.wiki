@@ -1,3 +1,5 @@
 - https://github.com/emafriki/BuscaLIMA
 - https://github.com/Clavel11/Pydoku
 - https://github.com/Ana-Karem-Garcia/Math_Travel
+- https://github.com/Dannvrg12/reinas/
+- https://github.com/CesarZarco/lima_latin_sqr
