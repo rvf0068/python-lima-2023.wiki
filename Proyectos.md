@@ -3,3 +3,6 @@
 - https://github.com/Ana-Karem-Garcia/Math_Travel
 - https://github.com/Dannvrg12/reinas/
 - https://github.com/CesarZarco/lima_latin_sqr
+- https://github.com/IsabelOrozco10/knapsack_tabu
+- https://github.com/DianaVG3110/authors_clasiffier/
+- https://github.com/ro420898/GenTSPSolver
