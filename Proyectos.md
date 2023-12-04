@@ -6,4 +6,4 @@
 - https://github.com/IsabelOrozco10/knapsack_tabu
 - https://github.com/DianaVG3110/authors_clasiffier/
 - https://github.com/ro420898/GenTSPSolver
-- https://github.com/fernandaleonn/CUADRADOSLATINOS
+- https://github.com/fernandaleonn/The-LIMA-s-traveling
